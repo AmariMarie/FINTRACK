@@ -1,0 +1,229 @@
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Set up account first.
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: No fingerprint has been generated.
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: First name: Last name: Account number (fictional): Account type: Opening balance: Account saved.
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Deposit amount: Invalid amount. Try again.
+Deposit amount: Deposit successful.
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Withdrawal amount: Insufficient funds.
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Withdrawal amount: Withdrawal successful.
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Balance: $550.00
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Savings threshold: AI-inspired (rule-based): Save another $150.00 to reach your goal.
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Saved fingerprint: 1830551421614434298
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Record matches saved fingerprint.
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Deposit amount: Deposit successful.
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Record change detected.
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Alex Example
+Account: DEMO001
+Type: Savings
+Balance: $575.00
+Last transaction: $25.00
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Quantum research: Financial optimization and risk modeling are potential research applications. Hardware noise, scale and uncertain practical speedups remain limitations. FINTRACK uses classical C++ only.
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Account reset.
+
+FINTRACK
+1. Enter Account Information
+2. Deposit Money
+3. Withdraw Money
+4. Check Account Balance
+5. Display Account Report
+6. Reset Account
+7. Exit
+8. AI-inspired Savings Advice
+9. Generate Record Fingerprint
+10. Verify Record Integrity
+11. Quantum Research
+Choice: Goodbye!
