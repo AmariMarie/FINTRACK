@@ -46,3 +46,13 @@ Hot pink `#FF00B6`, dark plum `#241222`, pale pink `#FCE6F5`, and white.
 
 ## Illustrative example
 Opening $1,000 + $500 deposit − $250 withdrawal = $1,250. A $2,000 savings goal leaves $750. This example is illustrative; see the captured test log for actual output.
+
+## Project Presentation and Professional Deliverables
+
+- [YouTube Video Presentation](https://youtu.be/7hg97dcS_O8)
+- [LinkedIn Research Poster and Project Post](https://www.linkedin.com/posts/madison-johnson-826b24397_fintrack-my-computer-science-ii-final-research-ugcPost-7534745334556602368-CjKX/)
+
+Created by Madison Johnson
+Concordia University Chicago
+CSC-2510 – Computer Science II
+Professor: Dr. Victor Govindaswamy
